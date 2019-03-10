@@ -1,6 +1,6 @@
-# 1. Installation
+# Installation
 
-## 1.a First, get the minimal requirements
+## Install requirements
 
 Install this requirements before to continue.
 
@@ -13,22 +13,22 @@ Desktop requirements :
 Device requirements :
 -   Frida-server (compatible version)
 
-## 1.b Next, build the dependencies
+## 2 Pull/build the dependencies
 
 First, you need to rebuild the dependencies for your version of node.
 Execute the following command from the repository containing the INSTALL.md file.
 ```
 npm install
 ``` 
-## 1.c Next, install the desired Android APIs (Optional)
+## 3 Setup the desired Android APIs (Optional)
 
 Dexcalibur source contains the decompiled Android API 22 Stubs (Android 7.0.0). If you need to hook or search a method relaying to a method or object from Android API version > 22, you will need to download or build the required APIs image.
      
-### 1.c.1 Import a prebuilt Android API images
+### A. Import a prebuilt Android API images
 
 The Android APIs image for each version will be published as soon as possible. 
 
-### 1.c.2 Build your own Android API images, from the SDK Android.
+### B. Build your own Android API images, from the SDK Android.
 
 * Download the desired Android API by using the Android SDK Manager.
 * Convert the **android.jar** file containing into a .dex file by using the Android **dx** tool.
