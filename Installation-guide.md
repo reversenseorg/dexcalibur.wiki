@@ -43,11 +43,32 @@ java -jar <ANDROID_SDK_HOME>/build-tools/lib/dx.jar --dex --core-library --outpu
 baksmali d <DEXCALIBUR_HOME>/APIs/android_<api_version>/android.dex 
 ```
 
-## 1.d Finally, you can run the application
+## 4 Configure
 
+Modify the following lines, into the **config.js** file, with the good values. 
+```
+    // Dexcalibur src location
+    dexcaliburPath: "/home/example/dexcalibur/src",
+    
+    // workspace location : folder where analyzed APK and data are stored
+    workspacePath: "/home/example/workspace/",
+    
+    // ADB location
+    adbPath: "/home/example/Android/Sdk/platform-tools/adb",
+    androidSdkPath: "/home/example/Android/Sdk/",
+
+    // APKTool location
+    apktPath: "/home/example/tools/apktool",
+```
+
+## 5 Run
+
+Ensure your device is connected and detected. 
+From the dexcalibur folder, run : 
 ```
 ./dexcalibur --app=com.app.test --port=8000 --pull
 ```
+If the **--pull** parameters is set, Dexcalibur will pull the targeted APK from the device.
 
 If you need to specify an API version, use the --api parameter with the desired version.
 
