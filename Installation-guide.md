@@ -1,5 +1,3 @@
-# Installation
-
 ## Install requirements
 
 Install this requirements before to continue.
@@ -60,10 +58,15 @@ Modify the following lines, into the **config.js** file, with the good values.
     // APKTool location
     apktPath: "/home/example/tools/apktool",
 ```
-
 ## 5 Run
 
 Ensure your device is connected and detected. 
+
+Start frida-server on your device (you should adapt the command) :
+```
+adb shell su -c "/data/local/tmp/frida-server"
+```
+
 From the dexcalibur folder, run : 
 ```
 ./dexcalibur --app=com.app.test --port=8000 --pull
