@@ -78,3 +78,15 @@ If you need to specify an API version, use the --api parameter with the desired 
 ```
 ./dexcalibur --app=com.app.test --api=android:7.0.0 --port=8000 --pull
 ```
+
+## 6 Troubleshooting
+
+### 6.A Dexcalibur fails to start (bad interpreter)
+
+If you get this error message *./dexcalibur: bad interpreter: /usr/bin/node: no such file or directory*, ensure *nodeJS* is installed and the path is good.
+
+If you don't know the path of the NodeJS interpreter, you can run dexcalibur by this way :
+```
+node --max-old-space-size=8192 ./dexcalibur <your params>
+```
+The parameter *--max-old-space-size* is optional but often required with large APKs.
