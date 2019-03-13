@@ -21,6 +21,15 @@ TODO
 
 # 2. Analyze
 
+The aim of Dexcalibur is to offer a way to perform several kind of analyze and correlate data.
+It starts by analyzing statically an APK file and dex files, instrumenting the application and analyzing data gathered by the hooks. 
+  
+## 2.a The "Bytecode explorer" tab
+
+
+## 2.b The "Application object finder" tab
+  
+
 # 3. Generate and customize hooks
 
 # 4. Scanners
