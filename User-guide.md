@@ -29,6 +29,14 @@ It starts by analyzing statically an APK file and dex files, instrumenting the a
 
 ## 2.b The "Application object finder" tab
   
+This view offers a search engine allowing you to request any kind of entity (class, method, field, static string, call, caller, keystore, ...) against a set constraints: 
+* Search a method by the type of the third arguments 
+* Search callers where the called function return a value of the expected type
+* Search a static strings by its value
+* Search a static byte array by its size (TODO)
+* Search a class by its inherited class or ancestors
+
+
 
 # 3. Generate and customize hooks
 
