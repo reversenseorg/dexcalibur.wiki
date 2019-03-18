@@ -26,15 +26,24 @@ It starts by analyzing statically an APK file and dex files, instrumenting the a
   
 ## 2.a The "Bytecode explorer" tab
 
+**This view is under development**
+
+This tab is the home page of Dexcalibur, its aim is to draw a quick view of the application. Give elements which allow an analyst to identify quickly the obfuscation properties, search class, and so.  
 
 ## 2.b The "Application object finder" tab
   
+Dexcalibur starts by disassembling the *.dex* files  contained into the APK file. It implies if it is a multidex  application and others dex files are encrypted, then Dexcalibur doesn't be aware of some classes. 
+
+The database requested by the search engine contains only the entities discovered statically (before the 1st run) and discovered by hooking the reflection API.
+
 This view offers a search engine allowing you to request any kind of entity (class, method, field, static string, call, caller, keystore, ...) against a set constraints: 
 * Search a method by the type of the third arguments 
 * Search callers where the called function return a value of the expected type
 * Search a static strings by its value
 * Search a static byte array by its size (TODO)
 * Search a class by its inherited class or ancestors
+* ...
+
 
 
 
