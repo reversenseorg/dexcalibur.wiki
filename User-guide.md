@@ -17,8 +17,12 @@ When the message *Server started on : 8080* appears, open your browser and goto 
 
 ## 1.b Analyze an application from an APK
 
-TODO
+You want discover the application and you have only the APK file ? use `--apk` parameter.
 
+```
+./dexcalibur --app=my.app --apk=$PWD/../../myapp.apk --port=8000
+```
+ 
 # 2. Analyze
 
 The aim of Dexcalibur is to offer a way to perform several kind of analyze and correlate data.
