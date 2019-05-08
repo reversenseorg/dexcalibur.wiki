@@ -18,28 +18,6 @@ Execute the following command from the repository containing the INSTALL.md file
 ```
 npm install
 ``` 
-## 3 Setup the desired Android APIs (Optional)
-
-Dexcalibur source contains the decompiled Android API 22 Stubs (Android 7.0.0). If you need to hook or search a method relaying to a method or object from Android API version > 22, you will need to download or build the required APIs image.
-     
-### A. Import a prebuilt Android API images
-
-The Android APIs image for each version will be published as soon as possible. 
-
-### B. Build your own Android API images, from the SDK Android.
-
-* Download the desired Android API by using the Android SDK Manager.
-* Convert the **android.jar** file containing into a .dex file by using the Android **dx** tool.
-```
-mkdir /tmp/dxc
-cp <ANDROID_SDK_HOME>/platforms/android_<api_version>/android.jar /tmp/dxc/android.jar
-unzip /tmp/dxc/android.jar /tmp/dxc/android_classes
-java -jar <ANDROID_SDK_HOME>/build-tools/lib/dx.jar --dex --core-library --output /tmp/dxc/android.dex /tmp/dxc/android_classes
-```
-* Smalify the resulting .dex file, and move *.smali files into the Dexcalibur folder
-```
-baksmali d <DEXCALIBUR_HOME>/APIs/android_<api_version>/android.dex 
-```
 
 ## 4 Configure
 
@@ -78,6 +56,33 @@ If you need to specify an API version, use the --api parameter with the desired 
 ```
 ./dexcalibur --app=com.app.test --api=android:7.0.0 --port=8000 --pull
 ```
+
+
+## 7 Use a different Android API version (default = Android 7.0.0)
+
+Dexcalibur source contains the decompiled Android API 22 Stubs (Android 7.0.0). If you need to hook or search a method relaying to a method or object from Android API version > 22, you will need to download or build the required APIs image.
+     
+### 7.A. Import a prebuilt Android API images
+
+The Android APIs image for each version will be published as soon as possible. 
+
+### 7.B. Build your own Android API images, from the SDK Android.
+
+(TODO...)
+
+* Download the desired Android API by using the Android SDK Manager.
+* Convert the **android.jar** file containing into a .dex file by using the Android **dx** tool.
+```
+mkdir /tmp/dxc
+cp <ANDROID_SDK_HOME>/platforms/android_<api_version>/android.jar /tmp/dxc/android.jar
+unzip /tmp/dxc/android.jar /tmp/dxc/android_classes
+java -jar <ANDROID_SDK_HOME>/build-tools/lib/dx.jar --dex --core-library --output /tmp/dxc/android.dex /tmp/dxc/android_classes
+```
+* Smalify the resulting .dex file, and move *.smali files into the Dexcalibur folder
+```
+baksmali d <DEXCALIBUR_HOME>/APIs/android_<api_version>/android.dex 
+```
+
 
 ## 6 Troubleshooting
 
