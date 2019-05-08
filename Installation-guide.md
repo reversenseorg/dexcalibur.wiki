@@ -59,7 +59,7 @@ If you need to specify an API version, use the --api parameter with the desired 
 ```
 
 
-## 5 Use a different Android API version (default = Android 7.0.0)
+## 5 (OPTIONAL) Use a different Android API version (default = Android 7.0.0)
 
 Dexcalibur source contains the decompiled Android API 22 Stubs (Android 7.0.0). If you need to hook or search a method relaying to a method or object from Android API version > 22, you will need to download or build the required APIs image.
      
@@ -85,7 +85,7 @@ baksmali d <DEXCALIBUR_HOME>/APIs/android_<api_version>/android.dex
 ```
 
 
-## 6 Troubleshooting
+## 6. Troubleshooting
 
 ### 6.A Dexcalibur fails to start (bad interpreter)
 
