@@ -1,4 +1,4 @@
-## Install requirements
+## 1 Install requirements
 
 Install this requirements before to continue.
 
@@ -19,7 +19,7 @@ Execute the following command from the repository containing the INSTALL.md file
 npm install
 ``` 
 
-## 4 Configure
+## 3 Configure
 
 Modify the following lines, into the **config.js** file, with the good values. 
 ```
@@ -36,7 +36,8 @@ Modify the following lines, into the **config.js** file, with the good values.
     // APKTool location
     apktPath: "/home/example/tools/apktool",
 ```
-## 5 Run
+
+## 4 Run
 
 Ensure your device is connected and detected. 
 
@@ -58,15 +59,15 @@ If you need to specify an API version, use the --api parameter with the desired 
 ```
 
 
-## 7 Use a different Android API version (default = Android 7.0.0)
+## 5 Use a different Android API version (default = Android 7.0.0)
 
 Dexcalibur source contains the decompiled Android API 22 Stubs (Android 7.0.0). If you need to hook or search a method relaying to a method or object from Android API version > 22, you will need to download or build the required APIs image.
      
-### 7.A. Import a prebuilt Android API images
+### 5.A. Import a prebuilt Android API images
 
 The Android APIs image for each version will be published as soon as possible. 
 
-### 7.B. Build your own Android API images, from the SDK Android.
+### 5.B. Build your own Android API images, from the SDK Android.
 
 (TODO...)
 
