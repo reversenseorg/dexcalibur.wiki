@@ -48,8 +48,17 @@ adb kill-server
 
 ### 5. Run ADB into the container
 
+List connected device *from the container* :
 ```
-guest$ adb devices
+adb devices
+```
+
+It is possible the device asks you to trust the computer fingerprint.
+
+### 6. Start Dexcalibur
+
+```
+./dexcalibur --app=<target.app> --port=8000
 ```
 
 ## B. MacOs host 
