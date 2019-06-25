@@ -41,6 +41,7 @@ This tab is the home page of Dexcalibur, its aim is to draw a quick view of the 
 ## 2.b The "Application object finder" tab
 
 This view offers a search engine allowing you to request any kind of entity (class, method, field, static string, call, byte array, ...) by any type of property or constraints like : 
+
 * Search a method by the type of the arguments 
 * Search callers where the called function return a value of the expected type
 * Search a static strings by its value
@@ -48,9 +49,37 @@ This view offers a search engine allowing you to request any kind of entity (cla
 * Search a class by its inherited class or ancestors
 * Search methods invoked dynamically
 * Search class loaded from an external Dex file
-...
+* ...
+
+Once you have found an element, you can explore its properties / parent / relations.
+
+For example, if the element is a method, you can see its properties : alias, properties, smali bytecode, xref from/to, xref from graph, and add a probe.
+
+## 2.c The "Hook dashboard" tab
+
+The view is your "hooking workspace", it resumes all hook existing for this application.
+
+### 2.c.1  Enable / disable an hook 
+
+You can turn a hook ON/OFF by clicking on the button. If the hook is turned to OFF (button is red and display "OFF"), the hook will not be deployed next runs. The hook code is not lose and you can turn it ON more later.
+
+### 2.c.2  Modify an hook
 
 
+
+
+### 2.c.2  Delete definitively an hook
+
+Hook can be move by clicking on the red trash button. Be aware, if it's a built-in hook it can breaks feature like dynamic discovering. It is generally a better choice to turn OFF the hook. 
+
+
+## 2.d The "Hook logs" tab
+
+## 2.e The "Security scanner" tab
+
+## 2.f The "Inspectors" tab
+
+## 2.g The "Device manager" tab
 
 
 # 3. Generate and customize hooks
