@@ -27,26 +27,28 @@ You want discover the application and you have only the APK file ? use `--apk` p
 
 The aim of Dexcalibur is to offer a way to perform several kind of analyze and correlate data.
 It starts by analyzing statically an APK file and dex files, instrumenting the application and analyzing data gathered by the hooks. 
+ 
+Dexcalibur starts by disassembling the *.dex* files  contained into the APK file. It implies if it is a multidex  application and some dex files are encrypted, then Dexcalibur doesn't be aware of some classes. 
+
+Before the first run, the internal database contains only element discovered statically. So, some xref or classes can exists into the application but not be found by Dexcalibur. After each run, if new elements are discovered, then the database is updated with these elements. 
   
 ## 2.a The "Bytecode explorer" tab
 
-**This view is under development**
+**This view is under development and could be remove**
 
 This tab is the home page of Dexcalibur, its aim is to draw a quick view of the application. Give elements which allow an analyst to identify quickly the obfuscation properties, search class, and so.  
 
 ## 2.b The "Application object finder" tab
-  
-Dexcalibur starts by disassembling the *.dex* files  contained into the APK file. It implies if it is a multidex  application and others dex files are encrypted, then Dexcalibur doesn't be aware of some classes. 
 
-The database requested by the search engine contains only the entities discovered statically (before the 1st run) and discovered by hooking the reflection API.
-
-This view offers a search engine allowing you to request any kind of entity (class, method, field, static string, call, caller, keystore, ...) against a set constraints: 
-* Search a method by the type of the third arguments 
+This view offers a search engine allowing you to request any kind of entity (class, method, field, static string, call, byte array, ...) by any type of property or constraints like : 
+* Search a method by the type of the arguments 
 * Search callers where the called function return a value of the expected type
 * Search a static strings by its value
-* Search a static byte array by its size (TODO)
+* Search a static byte array by its size or tags
 * Search a class by its inherited class or ancestors
-* ...
+* Search methods invoked dynamically
+* Search class loaded from an external Dex file
+...
 
 
 
