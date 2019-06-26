@@ -1,6 +1,6 @@
 Latest news can be found here.
 
-## 26 Jun. 2019 - Improvements : fields setter/getter
+## 26 Jun. 2019 - UI Improvements : fields setter/getter
 
 The views and queries involving cross references have been improved. The information is more accessible. 
 
