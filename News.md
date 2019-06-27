@@ -2,11 +2,21 @@ Latest news can be found here.
 
 ## 26 Jun. 2019 - UI Improvements : fields setter/getter
 
-The views and queries involving cross references have been improved. The information is more accessible. 
+The views and queries involving cross references have been improved. The information is more accessible for API user : **Field** have now *getters* and *setters* properties.
+
+
+The UI have been improved in order to display getters and setters. You can get xref for a field from the Class  view.
+
+
+![Xrefs of a field](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/gsetter_field.png)  
+
+
+![Explore fields from a class](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/field_xref.png)  
+
 
 When you search where a given symbol is referenced, if this symbol is a field, you can see if the instruction referencing this field sets or gets the value. 
 
-![](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/find_call_setget_field.png)  
+![Results of searching call or use of a symbol](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/find_call_setget_field.png)  
 
 ## 25 Jun. 2019 - Dexcalibur dockerfile improvements
 
