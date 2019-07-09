@@ -6,6 +6,7 @@ One of the main features of Dexcalibur have been implemented : "just-in-time dec
 
 The picture below shows the smali code of a function defined into a Dex file deciphered from a JNI library and loaded dynamically. Here, it is a crackme application and the static string is the flag. 
 
+![JITD](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/JITD_v1_class.png)
  
 
  
