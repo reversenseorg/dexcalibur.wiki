@@ -1,5 +1,15 @@
 Latest news can be found here.
 
+## 07 Jun. 2019 - New feature : "just-in-time decompilation" is available :)
+
+One of the main features of Dexcalibur have been implemented : "just-in-time decompilation". Dexcalibur hooks DexClassLoader constructor in order to detect dynamic loading of additional Dex file, potentially deciphered at runtime. Then, when new bytecode chunk is detected, the chunk is sent back to the server, it is decompiled and the internal database (graph) is updated with discovered elements such as packages, classes, methods, fields, strings, byte array, and so.
+
+The picture below shows the smali code of a function defined into a Dex file deciphered from a JNI library and loaded dynamically. Here, it is a crackme application and the static string is the flag. 
+
+ 
+
+ 
+
 ## 26 Jun. 2019 - UI Improvements : fields setter/getter
 
 The views and queries involving cross references have been improved. The information is more accessible for API user : **Field** have now *getters* and *setters* properties.
