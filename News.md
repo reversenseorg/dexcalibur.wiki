@@ -1,6 +1,6 @@
 Latest news can be found here.
 
-## 07 Jun. 2019 - New feature : "just-in-time decompilation" is available :)
+## 07 July 2019 - New feature : "just-in-time decompilation" is available :)
 
 One of the main features of Dexcalibur have been implemented : "just-in-time decompilation". Dexcalibur hooks DexClassLoader constructor in order to detect dynamic loading of additional Dex file, potentially deciphered at runtime. Then, when new bytecode chunk is detected, the chunk is sent back to the server, it is decompiled and the internal database (graph) is updated with discovered elements such as packages, classes, methods, fields, strings, byte array, and so.
 
@@ -15,7 +15,7 @@ Freshly discovered classes can be explored and its methods hooked :)
 
  
 
-## 26 Jun. 2019 - UI Improvements : fields setter/getter
+## 26 June 2019 - UI Improvements : fields setter/getter
 
 The views and queries involving cross references have been improved. The information is more accessible for API user : **Field** have now *getters* and *setters* properties.
 
@@ -33,7 +33,7 @@ When you search where a given symbol is referenced, if this symbol is a field, y
 
 ![Results of searching call or use of a symbol](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/find_call_setget_field.png)  
 
-## 25 Jun. 2019 - Dexcalibur dockerfile improvements
+## 25 June 2019 - Dexcalibur dockerfile improvements
 
 I patch a long term issue : frida cli was not installed -_-"
 The PATH env variable is now more complete, so you don't need to know the absolute path of ADB or Frida tools.
@@ -41,7 +41,7 @@ The PATH env variable is now more complete, so you don't need to know the absolu
 Theorically, the docker images contain the same major version of frida and node-frida, so there is probably lesser issue than a fresh install of Dexcalibur with an existing frida cli/server setup.
     
 
-## 23 Jun. 2019 - New inspector : Issue Inspector
+## 23 June 2019 - New inspector : Issue Inspector
 
 Actually, this inspector catch the call to the SecurityException constructor and tags resulting logs as "Error". It is usefull in order to catch permission issue without use "adb logcat".
 
