@@ -3,9 +3,9 @@
 Install this requirements before to continue.
 
 Desktop requirements :
--   NodeJS
--   Frida > 11.0.2
--   Java 
+-   NodeJS > 12.0.0 (else UInt64 buffer contained into the targeted bytecode are not fully supported) 
+-   Frida (any version, create an issue if you experiment a problem)
+-   Java > 8
 -   APKTool
 
 Device requirements :
@@ -18,6 +18,9 @@ Execute the following command from the repository containing the INSTALL.md file
 ```
 npm install
 ``` 
+
+** You experiment some difficulties to install frida node module ? **
+> If npm says there is not a module build for your node version, don't worry ! Check your node version with the command *node --version*, if your major version is less than 12 you need to upgrade your node setup  or use NVM (node version manager), else install manually an older version of the frida module with *npm install frida@12.1.1* for example. 
 
 ## 3 Configure
 
