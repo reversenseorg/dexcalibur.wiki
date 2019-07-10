@@ -73,8 +73,21 @@ When you know the signature of method(s) to hook, you can declare a hook for the
 The code below shows how to declare a hook for each SecurityException constructors.  
 
 If you expect to hook a single method, the field **method** should contains the method signature as a String.  
-Else, if you need to hook several methods but you expect to do samething with your hook, the value of the **method** field can be an array of signature, such as in the following picture.
+```
+IssueInspector.hookSet.addIntercept({
+    method: "java.lang.SecurityException.<init>()<void>",
+```
 
+Else, if you need to hook several methods but you expect to do samething with your hook, the value of the **method** field can be an array of signature, such as in the following picture.
+```
+IssueInspector.hookSet.addIntercept({
+    method: [
+        "java.lang.SecurityException.<init>()<void>",	
+        "java.lang.SecurityException.<init>(<java.lang.String>)<void>",	
+        "java.lang.SecurityException.<init>(<java.lang.String><java.lang.Throwable>)<void>",	
+        "java.lang.SecurityException.<init>(<java.lang.Throwable>)<void>"
+    ],
+```
 You can insert your hook, before, after or in place of, the original method. Declare the hook code into the corresponding field:
 
 * interceptBefore : the code will be executed before to call the hooked method
