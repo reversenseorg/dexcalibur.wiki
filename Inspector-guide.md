@@ -23,7 +23,7 @@ Each inspector must be inside separate folder and the inspector filename must be
 ```
 dexcalibur/
     inspectors/
-        MyInspector/
+-------> MyInspector/
             inspector.js 
             service/ 
                 main.js
