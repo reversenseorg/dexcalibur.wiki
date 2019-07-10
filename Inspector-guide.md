@@ -20,13 +20,13 @@ A partial list of existing - listenable - events are listed here : TODO
 
 Each inspector must be inside separate folder and the inspector filename must be named "inspector.js". 
 
-`
+```
 inspector.js 
 service/ 
     main.js
 web/
     main.html
-`
+```
   
 The main file is "inspector.js" where the Inspector is declared. 
 
