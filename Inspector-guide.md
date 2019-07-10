@@ -31,7 +31,11 @@ dexcalibur/
                 main.html
 ```
   
-The main file is "inspector.js" where the Inspector is declared. 
+The main file is "inspector.js" where the Inspector is declared. The folders */service/* and */web/* are optional, and should be used only if you expect to add a GUI to your inspector.
+
+If your inspector has a GUI, the user will be able to display it by clicking the "show" button, else there is not this button. The picture below shows the "Data classifier" inspector has not GUI, but the "Bytecode cleaner" has one. 
+
+![List of inspector and "show" button](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/inspector_howto_show.png)
 
  
 ## 2. Add a graphical user interface
