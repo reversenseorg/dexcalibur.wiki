@@ -22,9 +22,9 @@ Each inspector must be inside separate folder and the inspector filename must be
 
 * inspector.js 
 * service/ 
-*    main.js
+ * main.js
 * web/
-*    main.html
+ * main.html
   
 The main file is "inspector.js" where the Inspector is declared. 
 
