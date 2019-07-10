@@ -57,7 +57,71 @@ var IssueInspector = new API.Inspector({
 module.exports = IssueInspector;
 ```
 
-The first step is to create a new instance of Inspector class and its hookset. The field **id** is mandatory and it is the unique identifier of the inspector into Dexcalibur. The fields **name** and **description** are only used in order to give more information about the inspector to your users. 
+The first step is to create a new instance of Inspector class and its hookset. The field **id** is mandatory and it is the unique identifier of the inspector into Dexcalibur. The fields **name** and **description** are only used in order to give more information about the inspector to your users. And finally, the instance must be exported like any node module.
+
+Now, the next step is to declare hook or event listeners.
+
+## 3. Declaring a hook
+
+Each inspector contains an hook set where all hooks are declared. Two type of hook are supported:
+*probes: log only parameter and return values (generated)
+*intercepters: do something which must be defined
+
+
+When you know the signature of method(s) to hook, you can declare a hook for these signatures.
+The code below shows how to declare a hook for each SecurityException constructors.  
+
+If you expect to hook a single method, the field **method** should contains the method signature as a String.  
+Else, if you need to hook several methods but you expect to do samething with your hook, the value of the **method** field can be an array of signature, such as in the following picture.
+
+You can insert your hook, before, after or in place of, the original method. Declare the hook code into the corresponding field:
+
+*interceptBefore : the code will be executed before to call the hooked method
+*interceptAfter : the code will be executed after to call the hooked method
+*interceptReplace : the hooked method will be replace by the given hook code
+
+Finally, you can define a callback function into the field **onMatch**, this function will be called server-side (where dexcalibur runs) only if the message sent back to the server contains **match: true**. This behavior will be describe into another section. The example below contains a callback which emits a new event "hook.except.security.new" when a new SecurityException is created. This event can now be catch by any other inspector or it self.
+
+```
+IssueInspector.hookSet.addIntercept({
+    method: [
+        "java.lang.SecurityException.<init>()<void>",	
+        "java.lang.SecurityException.<init>(<java.lang.String>)<void>",	
+        "java.lang.SecurityException.<init>(<java.lang.String><java.lang.Throwable>)<void>",	
+        "java.lang.SecurityException.<init>(<java.lang.Throwable>)<void>"
+    ],
+    onMatch: function(ctx,event){
+        IssueInspector.emits("hook.except.security.new",event);
+    },
+    interceptBefore: ` 
+
+            var msg="";    
+            if(isInstanceOf(arg0,"java.lang.String"))
+                msg = arg0;
+            else
+                msg = "<unknow>";
+
+            send({ 
+                id:"@@__HOOK_ID__@@", 
+                match: true, 
+                data: {
+                    msg: msg
+                },
+                after: false, 
+                msg: "SecurityException", 
+                tags: [{
+                    style:"black",
+                    text: "error"
+                }],
+                action: "" 
+            });
+    `
+});
+```
+
+## 4. Declaring an event listener
+
+## 5. 
 
 ## 3. Add a graphical user interface
 
