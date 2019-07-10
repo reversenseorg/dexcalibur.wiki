@@ -20,7 +20,7 @@ npm install
 ``` 
 
 **You experiment some difficulties to install frida node module ?**
-> If npm says there is not a module build for your node version, don't worry ! Check your node version with the command *node --version*, if your major version is less than 12 you need to upgrade your node setup  or use NVM (node version manager), else install manually an older version of the frida module with *npm install frida@12.1.1* for example. 
+> If NPM says there is not a module build for your node version, don't worry ! Check your node version with the command "*node --version*", if your major version is less than 12 you need to upgrade your node setup  or use NVM (node version manager), else install manually an older version of the frida module with "*npm install frida@12.1.1*" for example. 
 
 ## 3 Configure
 
@@ -39,6 +39,12 @@ Modify the following lines, into the **config.js** file, with the good values.
     // APKTool location
     apktPath: "/home/example/tools/apktool",
 ```
+
+If Java binary is not in your $PATH, add the absolute path to your configuration file:
+```
+    javaBinPath: "/your/java/bin/path"
+```
+
 
 ## 4 Run
 
