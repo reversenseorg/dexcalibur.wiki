@@ -5,5 +5,6 @@ This wiki contains lot of information about Dexcalibur from how to install the t
 
 * [News]()
 * [Gallerie]()
+* [Troubleshoots](https://github.com/FrenchYeti/dexcalibur/wiki/Troubleshoots)
 * [Installation guide](https://github.com/FrenchYeti/dexcalibur/wiki/Inspector-guide)
 
