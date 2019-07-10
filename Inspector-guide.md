@@ -64,8 +64,9 @@ Now, the next step is to declare hook or event listeners.
 ## 3. Declaring a hook
 
 Each inspector contains an hook set where all hooks are declared. Two type of hook are supported:
-*probes: log only parameter and return values (generated)
-*intercepters: do something which must be defined
+
+* probes: log only parameter and return values (generated)
+* intercepters: do something which must be defined
 
 
 When you know the signature of method(s) to hook, you can declare a hook for these signatures.
@@ -76,9 +77,9 @@ Else, if you need to hook several methods but you expect to do samething with yo
 
 You can insert your hook, before, after or in place of, the original method. Declare the hook code into the corresponding field:
 
-*interceptBefore : the code will be executed before to call the hooked method
-*interceptAfter : the code will be executed after to call the hooked method
-*interceptReplace : the hooked method will be replace by the given hook code
+* interceptBefore : the code will be executed before to call the hooked method
+* interceptAfter : the code will be executed after to call the hooked method
+* interceptReplace : the hooked method will be replace by the given hook code
 
 Finally, you can define a callback function into the field **onMatch**, this function will be called server-side (where dexcalibur runs) only if the message sent back to the server contains **match: true**. This behavior will be describe into another section. The example below contains a callback which emits a new event "hook.except.security.new" when a new SecurityException is created. This event can now be catch by any other inspector or it self.
 
