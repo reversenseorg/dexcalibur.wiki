@@ -55,6 +55,18 @@ Once you have found an element, you can explore its properties / parent / relati
 
 For example, if the element is a method, you can see its properties : alias, properties, smali bytecode, xref from/to, xref from graph, and add a probe.
 
+**Important : any pattern set after ":" symbol into a request is a RegExp pattern, so if you expect an exact match please add "^" and "$" symbols**
+
+### 2.b.1 Pre-built request
+
+Buttons under Search input are prebuilt requests. Click on the button, enter your RegExp patterns and click ok. It will craft a request. By clicking "Search", you perform your search over the application graph and Dexcalibur internal database.
+
+### 2.b.2 Write custom request
+
+Available fields and opérations, callable into a request, are documented in the dedicated page : Finder API.
+
+Fields are subject to change and can be customized by plugins, so documentation cannot be exhaustive.
+
 ## 2.c The "Hook dashboard" tab
 
 The view is your "hooking workspace", it resumes all hook existing for this application.
