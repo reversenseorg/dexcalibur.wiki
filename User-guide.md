@@ -67,6 +67,13 @@ Available fields and opérations, callable into a request, are documented in the
 
 Fields are subject to change and can be customized by plugins, so documentation cannot be exhaustive.
 
+### 2.b.3 Rename symbol
+
+Symbols - such as method name, class name, field name and so - can be aliased through the "rename" button. Its purpose is to improve understanding by broadcasting the alias into other views/features like xref.
+
+Aliases can be saved and share with other users. If several users work remotely with the same instance, they share automatically all aliases.
+
+
 ## 2.c The "Hook dashboard" tab
 
 The view is your "hooking workspace", it resumes all hook existing for this application.
