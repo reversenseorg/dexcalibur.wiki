@@ -1,4 +1,25 @@
 Latest news can be found here.
+## 06 November 2019 - Release v0.6 + Major update
+
+Latest version comes with lot of new features and changes.
+
+New features:
+- Hook editor helpers: the hook editor embeds a navigation bar of hook snippets for Java and native hooks.
+- 
+
+Fix:
+- Device Manager has been partially rewritten to be more stable. Default device where hooks should be deployed can be selected.
+- Save/Open feature has been patched and UI redesigned.
+- "Delete hook" works again.
+
+Changes:
+- Migration to Bootstrap 4
+- UI theme
+- Remote errors are now partially rendered client-side 
+- UI is more compact, so more data can be displayed into a screen.
+- Navigation bar has been rewritten to offer fastest access to features/inspectors
+- 
+
 
 ## 07 July 2019 - New feature : "just-in-time decompilation" is available :)
 
