@@ -5,7 +5,9 @@ Latest version comes with lot of new features and changes.
 
 New features:
 - Hook editor helpers: the hook editor embeds a navigation bar of hook snippets for Java and native hooks.
-- 
+- Polymorphic hook: static value into hook code can filled/updater automatically with data from previous application+hook execution. Allowing to do evolutive black-list.
+- [Partial] Dynamic hook loading: when a method is hooked, the condition to load/unload hook can be defined. Now, you can configure from UI a hook to deploy only if a condition is verified at runtime. 
+
 
 Fix:
 - Device Manager has been partially rewritten to be more stable. Default device where hooks should be deployed can be selected.
