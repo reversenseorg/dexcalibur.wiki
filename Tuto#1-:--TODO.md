@@ -22,11 +22,16 @@ The aim of each parameters :
 * **--pull** is optional, if set Dexcalibur downloads the application package from the connected Device.
 * **--port** is optional, the value is webserver port where GUI is available (here http://127.0.0.1:8000 ).
 
-*Tips:*
-**To be sure to conserve your setup, I greatly encourage you to move your dexcalibur configuration file out of Dexcalibur folder and to start Dexcalibur with --config params.**
+---
+
+**Tips:**
+
+*To be sure to conserve your setup, I greatly encourage you to move your dexcalibur configuration file out of Dexcalibur folder and to start Dexcalibur with --config params.*
 ```
 ./dexcalibur --app=com.whatsapp --config=$PWD/../config.js --port=8000 --pull
 ```
+
+---
 
 
 If you expects to analyze an application installed on a device, and never analyzed by Dexcalibur, you can use **--pull** parameter to order to Dexcalibur to download the application. 
