@@ -35,11 +35,10 @@ The aim of each parameters :
 
 If you encounter shell errors when ./dexcalibur starts, then check shebang (```#!``` symbol) at begin of ./dexcalibur file. The node binary path can be false.
 
-Now, Dexcalibur should print some logs into your terminal looking like:
+Now, Dexcalibur should print some logs into your terminal looking like (some data have been omit):
 ```
 [INFO]  Given configuration file loaded
-[INFO] [HookManager:refreshScanner] New scanner added : Deobfuscater
-<... omitted ...>
+...
 [INFO] [Inspector::injectContext][FrontController] saver registered !
 [INFO] 
 
@@ -61,6 +60,18 @@ Now, Dexcalibur should print some logs into your terminal looking like:
 ╚════════════════════════════════════════════════════════════════════════════╝
 
 [*] Working directory : /Users/salade/Tools/dxc/workspace/com.whatsapp
+[INFO] Unrecognized key (single token) : usb:336658432X
+USB usb:336658432X [ 'usb', '336658432X' ]
+╔═══════════════════════════[ Android devices ]═══════════════════════════════╗
+║ 02581073e1c3398f/usb/336658432X                                             ║
+╚═════════════════════════════════════════════════════════════════════════════╝
+
+[*] Device selected : 02581073e1c3398f
+[*] Package found
+[*] Package downloaded to /Users/salade/Tools/dxc/workspace/com.whatsapp/com.whatsapp.apk
+S: WARNING: Could not write to (/Users/salade/Library/apktool/framework), using /var/folders/76/12f7yq_s09v0skvs08ytc7000000gn/T/ instead...
+S: Please be aware this is a volatile directory and frameworks could go missing, please utilize --frame-path if the default storage directory is unavailable
+[*] APK decompiled in /Users/salade/Tools/dxc/workspace/com.whatsapp/dex
 [INFO] Scanning platform android:7.0.0
 [*] Smali analyzing done.
 ---------------------------------------
@@ -70,52 +81,56 @@ Now, Dexcalibur should print some logs into your terminal looking like:
 ------------------------------------------
 [INFO] DB size : 3683
 [INFO] 200/3683 Classes mapped (android.app.usage.UsageStatsManager)
-<... omitted ...>
+...
 [INFO] 3683/3683 Classes mapped (org.xmlpull.v1.sax2.Driver)
 [*] 35556 methods indexed
 [*] 16380 fields indexed
 [*] 130193 instructions indexed
 [*] 33921 method calls mapped
 [*] 2713 field calls mapped
-
 [INFO] Scanning default path : /Users/salade/Tools/dxc/workspace/com.whatsapp/dex
 [*] Smali analyzing done.
 ---------------------------------------
-[*] 12195 classes analyzed. 
+[*] 12791 classes analyzed. 
 
 [*] Start object mapping ...
 ------------------------------------------
-[INFO] DB size : 15887
-[INFO] 200/12195 Classes mapped (b.a.a.a.a$a)
-[INFO] 400/12195 Classes mapped (c.a.f.U$a)
-[INFO] 600/12195 Classes mapped (c.f.c.d)
-[INFO] 800/12195 Classes mapped (c.j.a.u)
-[INFO] 1000/12195 Classes mapped (c.t.aa)
-[INFO] 1200/12195 Classes mapped (com.google.android.material.floatingactionbutton.FloatingActionButton)
-[INFO] 1400/12195 Classes mapped (com.whatsapp.Conversation)
-[INFO] 1600/12195 Classes mapped (com.whatsapp.MessageDetailsActivity$c)
-[INFO] 1800/12195 Classes mapped (com.whatsapp.WebImagePicker$a)
-[INFO] 2000/12195 Classes mapped (com.whatsapp.jobqueue.job.SendRetryReceiptJob)
-[INFO] 2200/12195 Classes mapped (com.whatsapp.status.playback.fragment.StatusPlaybackFragment)
-[INFO] 2400/12195 Classes mapped (d.c.a.c$j)
-[INFO] 2600/12195 Classes mapped (d.d.a.a.b.s)
-[INFO] 2800/12195 Classes mapped (d.e.a.b.c.a)
-<... omitted ...>
-[INFO] 12000/12195 Classes mapped (g.a.a.f)
-[INFO] 12195/12195 Classes mapped (pl.droidsonroids.gif.GifInfoHandle)
-[*] 89598 methods indexed
-[*] 59772 fields indexed
-[*] 1470828 instructions indexed
-[*] 362028 method calls mapped
-[*] 256091 field calls mapped
-[*] 6319 files analyzed
+[INFO] DB size : 16483
+[INFO] 200/12791 Classes mapped (X.03h)
+[INFO] 400/12791 Classes mapped (X.07B)
+...
+[INFO] 12791/12791 Classes mapped (pl.droidsonroids.gif.GifInfoHandle)
+[*] 86754 methods indexed
+[*] 63144 fields indexed
+[*] 1454803 instructions indexed
+[*] 362046 method calls mapped
+[*] 245664 field calls mapped
+[*] 6678 files analyzed
 [*] 0 files analyzed
 [INFO] [INSPECTOR][TASK] Trying to restore previous data of DynLoaderInspector ... 
 [PROBE][HOOK SET] Add :  android.os.Parcelable$ClassLoaderCreator.createFromParcel(<android.os.Parcel><java.lang.ClassLoader>)<java.lang.Object>
-<... omitted ...>
+...
 [INTERCEPT][HOOK SET] Add :  java.lang.Runtime.loadLibrary(<java.lang.String>)<void>
+Server started on : 8000
+[INFO] [AppTopo][activity] Internal dependencies mapped for : org.npci.commonlibrary.GetCredential
+[INFO] [AppTopo][activity] Internal dependencies mapped for : com.whatsapp.payments.ui.IndiaUpiPaymentsTosActivity
+...
+[INFO] [AppTopo][receiver] Internal dependencies mapped for : com.google.firebase.iid.FirebaseInstanceIdReceiver
 ```  
 
+Now, Dexcalibur has successfully downloaded, dissembled Dex and analyzed statically (partially) the application. You can now open your favorite browser and set the URL : 
+```
+http://127.0.0.1:8000
+``` 
+
+## 3. Discover application content
+
+Application information, such as manifest content / permissions / activities / receivers / services / providers, are available through "APK" tab.
+
+TODO_IMG_NAV_BAR
+
+From this interface, you can explore raw manifest, permissions, activities and more. 
+  
 
 
  
