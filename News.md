@@ -2,7 +2,7 @@ Latest news can be found here.
 
 ## 02 December 2019 - New feature : auto save
 
-Did you never be afraid to lost your work when Dexcalibur crashes/exits ? Actually, a backup mechanism already exists, however you need to go into Setting -> Save menu, so it can be boring...
+Did you never be afraid to lost your work when Dexcalibur crashes/exits ? Actually, a backup mechanism already exists, however you need to go into Setting -> Save menu, so it can be boring...   
 
 New feature "Auto-save" allows you to automatically backup (into a file) Dexcalibur changes such as hook status, hook code, and aliases, when these are modified. At next Dexcalibur start, backuped data will be automatically restored.
 
@@ -11,7 +11,14 @@ New feature "Auto-save" allows you to automatically backup (into a file) Dexcali
 You can turn ON/OFF  auto-save by clicking on corresponding switch at right of navbar.
 
 ![Auto-save status](https://raw.githubusercontent.com/FrenchYeti/dexcalibur-doc/master/pictures/autosave_status_off.png)
+
+Auto-save backup data into a file when :
+* you **change hook code and click "save"** or "save & reply" from hook editor
+* you **enable/disable a hook** from its on/off button
+* you **rename a class/method/field**
+
  
+
 
 ## 06 November 2019 - Release v0.6 + Major update
 
