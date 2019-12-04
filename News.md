@@ -17,7 +17,9 @@ Auto-save backup data into a file when :
 * you **enable/disable a hook** from its on/off button
 * you **rename a class/method/field**
 
- 
+ Link:
+[https://github.com/FrenchYeti/dexcalibur/releases/tag/V0.6.1](https://github.com/FrenchYeti/dexcalibur/releases/tag/V0.6.1)
+
 
 
 ## 06 November 2019 - Release v0.6 + Major update
